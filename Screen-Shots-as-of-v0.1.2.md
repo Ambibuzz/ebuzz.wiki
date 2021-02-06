@@ -36,10 +36,26 @@ When saved, the Purchase Receipt is saved as Draft in the system
 ![Purchase Receipt Entry](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/PurchaseReceiptDetails.png?raw=true)
 
 ### Work Order List
+The colour dot the status of the work order as per the workflow of the document
 ![Work Order List](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/WorkOrderList.png?raw=true)
 
 ### Work Order Details
 ![Work Order Details](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/WorkOrderDetails.png?raw=true)
+
+### Quality Inspections entry form
+![Quality Inspection Entry - Step 1](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/QualityInspectionForm-2.png?raw=true)
+
+### Quality Inspections entry form - Step 2
+![Quality Inspection Entry - Step 2](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/QualityInspectionForm-3.png?raw=true)
+
+### Quality Inspections entry form - Step 3
+![Quality Inspection Entry - Step 3](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/QualityInspectionForm-4.png?raw=true)
+
+### Quality Inspections List, with state of the workflow
+![Quality Inspection List](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/QualityInspectionList.png?raw=true)
+
+### Quality Inspections Details, once a QA Inspection is selected
+![Quality Inspection Details, for any selected Quality Inspection Item](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/QualityInspectionDetails.png?raw=true)
 
 ### Leave Balance Dashboard, showing leave balances
 ![Leave Balance Dashboard](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/LeaveBalanceDashboard.png?raw=true)
