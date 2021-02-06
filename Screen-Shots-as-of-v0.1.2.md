@@ -31,10 +31,6 @@
 When saved, the Purchase Receipt is saved as Draft in the system
 ![Purchase Receipt Entry](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/PurchaseReceiptDetails.png?raw=true)
 
-### When creating a Purchase Receipt from a Purchase Order, it allows for editing the quantity.
-When saved, the Purchase Receipt is saved as Draft in the system
-![Purchase Receipt Entry](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/PurchaseReceiptDetails.png?raw=true)
-
 ### Work Order List
 The colour dot the status of the work order as per the workflow of the document
 ![Work Order List](https://github.com/Ambibuzz/ebuzz/blob/0.1.2/screenshots/WorkOrderList.png?raw=true)
